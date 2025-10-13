@@ -1,8 +1,10 @@
 import pytest
 from src.calculator import add, subtract, multiply, divide
+
+
 class TestBasicOperations:
     """Test basic arithmetic operations"""
-    
+
     def test_add_positive_numbers(self):
         """Test adding positive numbers"""
         assert add(2, 3) == 5
